@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e6eaf0">
+  <meta name="description" content="FASHION, LDA. — Loja virtual de roupas femininas para adolescentes e mulheres dos 16 aos 50 anos. Vista-se com estilo, escolha FASHION!">
+  <title>FASHION, LDA. | Loja Virtual & Atendimento</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Barra de Topo -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Moda Feminina • Dos 16 aos 50 anos</span>
+      <div class="top-bar-right">
+        <span>Informações e Compras: <a href="tel:+258874888990">+258 87 488 8990</a></span>
+        <button type="button" class="top-bar-admin-btn" id="open-admin-topbar">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+          Painel Admin
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">✦</span>
+        <div>
+          <span class="brand-name">FASHION, LDA.</span>
+          <span class="brand-tagline">Moda Feminina</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#faixas-precos">Faixas Etárias & Preços</a>
+        <a href="#sobre">Sobre Nós</a>
+        <a href="#atendimento">Atendimento & FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-outline-sm" id="open-admin-header" title="Abrir Painel Administrativo de Preços">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          Painel
+        </button>
+        <button type="button" class="btn-outline-sm" id="open-chat-header">
+          <span class="status-dot"></span> Assistente
+        </button>
+        <button type="button" class="cart-trigger" id="cart-trigger" aria-label="Abrir cesto de compras">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Cesto</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Apresentação -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">CARTA DE APRESENTAÇÃO • COLEÇÃO OFICIAL</span>
+          <h1>Vista-se com estilo, escolha <em>FASHION!</em></h1>
+          <p class="hero-lead">
+            Dedicada à comercialização de roupas femininas para adolescentes e mulheres dos <strong>16 aos 50 anos</strong>. Proporcionamos uma variedade de peças de vestuário pensadas para responder às suas necessidades, preferências e estilos.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalogo" class="btn-primary">Explorar Catálogo</a>
+            <button type="button" class="btn-secondary" id="open-chat-hero">Falar com Assistente</button>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>5 Categorias</strong>
+              <span>Vestidos, Íntimas, Blusas, Calças e Lenços</span>
+            </div>
+            <div class="highlight-item">
+              <strong>16 – 21 Anos</strong>
+              <span>300,00 MT a 550,00 MT</span>
+            </div>
+            <div class="highlight-item">
+              <strong>22 – 50 Anos</strong>
+              <span>600,00 MT a 1.200,00 MT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-badge">FASHION, LDA.</div>
+          <h2>As Nossas Categorias</h2>
+          <p>Peças selecionadas para cada fase e estilo da mulher.</p>
+          <ul class="category-pill-list">
+            <li><span>01</span> Vestidos</li>
+            <li><span>02</span> Roupas Íntimas</li>
+            <li><span>03</span> Blusas</li>
+            <li><span>04</span> Calças</li>
+            <li><span>05</span> Lenços</li>
+          </ul>
+          <div class="hero-card-footer">
+            <div>
+              <small>Atendimento e Encomendas</small>
+              <strong>+258 87 488 8990</strong>
+            </div>
+            <a href="tel:+258874888990" class="btn-call">Ligar Agora ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabela de Faixas Etárias e Preços -->
+    <section class="pricing-tiers" id="faixas-precos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">TABELA OFICIAL</span>
+          <h2>Faixas Etárias e Intervalos de Preços</h2>
+          <p>Os nossos produtos estão organizados de acordo com as seguintes faixas etárias:</p>
+        </div>
+
+        <div class="tiers-grid">
+          <article class="tier-card">
+            <div class="tier-header">
+              <span class="tier-age">Dos 16 aos 21 anos</span>
+              <span class="tier-label">Linha Jovem & Adolescente</span>
+            </div>
+            <div class="tier-price">300,00 MT <span>a</span> 550,00 MT</div>
+            <p>Peças leves, modernas e versáteis pensadas para o estilo jovem feminino.</p>
+            <button type="button" class="btn-tier" data-filter-age="16-21">Ver peças desta faixa →</button>
+          </article>
+
+          <article class="tier-card featured">
+            <div class="tier-header">
+              <span class="tier-age">Dos 22 aos 50 anos</span>
+              <span class="tier-label">Linha Mulher & Elegância</span>
+            </div>
+            <div class="tier-price">600,00 MT <span>a</span> 1.200,00 MT</div>
+            <p>Acabamento sofisticado, conforto e elegância para o dia a dia e ocasiões especiais.</p>
+            <button type="button" class="btn-tier" data-filter-age="22-50">Ver peças desta faixa →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo da Loja Virtual -->
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">LOJA VIRTUAL</span>
+          <h2>Os Nossos Produtos</h2>
+          <p>Explore vestidos, roupas íntimas, blusas, calças e lenços. Selecione a peça para adicionar ao cesto ou consultar tamanhos.</p>
+        </div>
+
+        <!-- Filtros de Categoria e Faixa Etária -->
+        <div class="catalog-controls">
+          <div class="filter-group" role="group" aria-label="Filtrar por categoria">
+            <button type="button" class="filter-btn active" data-category="todos">Todos (43)</button>
+            <button type="button" class="filter-btn" data-category="Vestidos">Vestidos (17)</button>
+            <button type="button" class="filter-btn" data-category="Roupas Íntimas">Roupas Íntimas (4)</button>
+            <button type="button" class="filter-btn" data-category="Blusas">Blusas (8)</button>
+            <button type="button" class="filter-btn" data-category="Calças">Calças (8)</button>
+            <button type="button" class="filter-btn" data-category="Lenços">Lenços (6)</button>
+          </div>
+
+          <div class="catalog-right-controls">
+            <input type="search" id="catalog-search" class="catalog-search" placeholder="Pesquisar peça, cor ou estilo..." aria-label="Pesquisar produtos no catálogo">
+            <div class="age-filter-group" role="group" aria-label="Filtrar por faixa etária">
+              <label for="age-select">Faixa:</label>
+              <select id="age-select">
+                <option value="todas">Todas (16 aos 50 anos)</option>
+                <option value="16-21">Dos 16 aos 21 anos (300 – 550 MT)</option>
+                <option value="22-50">Dos 22 aos 50 anos (600 – 1.200 MT)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <p class="catalog-results-meta" id="catalog-results-meta">A mostrar 43 de 43 peças</p>
+
+        <!-- Barra de Modo Edição Rápida no Catálogo (só visível após login de admin) -->
+        <div class="inline-admin-bar" id="inline-admin-bar" role="status" aria-live="polite" hidden>
+          <div class="inline-admin-bar-info">
+            <span class="inline-admin-badge">⚡ MODO ADMIN</span>
+            <span>Edição rápida de preços e imagens activa — cada alteração guarda automaticamente.</span>
+          </div>
+          <div class="inline-admin-bar-actions">
+            <button type="button" class="btn-outline-sm" id="inline-open-panel-btn">Abrir Lista Completa</button>
+            <button type="button" class="btn-primary" id="inline-exit-admin-btn">Terminar Edição</button>
+          </div>
+        </div>
+
+        <!-- Grelha de Produtos -->
+        <div class="products-grid" id="products-grid">
+          <!-- Preenchido dinamicamente por script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a Empresa -->
+    <section class="about-section" id="sobre">
+      <div class="container about-grid">
+        <div>
+          <span class="section-tag">A NOSSA EMPRESA</span>
+          <h2>Sobre a FASHION, LDA.</h2>
+          <p>
+            A <strong>FASHION, LDA.</strong> é uma empresa dedicada à comercialização de roupas femininas, destinada a adolescentes e mulheres com idades compreendidas entre os 16 e os 50 anos.
+          </p>
+          <p>
+            O nosso objectivo é proporcionar às nossas clientes uma variedade de peças de vestuário — incluindo <strong>vestidos, roupas íntimas, blusas, calças e lenços</strong> — procurando responder sempre às suas necessidades, preferências e estilos.
+          </p>
+        </div>
+        <div class="contact-card">
+          <h3>Contacto para Informações e Compras</h3>
+          <p>Para solicitar informações adicionais, consultar a disponibilidade de tamanhos ou efectuar uma compra, entre em contacto directo connosco:</p>
+          <div class="phone-box">
+            <span>Telefone / Atendimento</span>
+            <a href="tel:+258874888990">+258 87 488 8990</a>
+          </div>
+          <p class="slogan-quote">“Vista-se com estilo, escolha FASHION!”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secção de Apoio ao Cliente e Perguntas Frequentes -->
+    <section class="support-section" id="atendimento">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">APOIO AO CLIENTE</span>
+          <h2>Perguntas Frequentes & Atendimento Virtual</h2>
+          <p>Clique numa pergunta abaixo ou utilize o nosso assistente flutuante no canto inferior direito a qualquer momento.</p>
+        </div>
+
+        <div class="faq-cards-grid">
+          <button type="button" class="faq-card" data-open-faq="catalogo">
+            <strong>Ver catálogo e preços</strong>
+            <span>Consulte todas as peças disponíveis, valores e faixas etárias.</span>
+          </button>
+          <button type="button" class="faq-card" data-open-faq="tamanho">
+            <strong>Qual é o tamanho do produto?</strong>
+            <span>Veja a tabela de tamanhos e como confirmar disponibilidade em stock.</span>
+          </button>
+          <button type="button" class="faq-card" data-open-faq="preco">
+            <strong>Faixas etárias e preços</strong>
+            <span>Dos 16 aos 21 anos (300–550 MT) e dos 22 aos 50 anos (600–1.200 MT).</span>
+          </button>
+          <button type="button" class="faq-card" data-open-faq="comoComprar">
+            <strong>Como fazer uma compra?</strong>
+            <span>Passo a passo para encomendar pelo cesto ou pelo +258 87 488 8990.</span>
+          </button>
+        </div>
+
+        <div class="support-cta-row">
+          <button type="button" class="btn-primary" id="open-chat-section">Abrir Assistente Virtual</button>
+          <a href="tel:+258874888990" class="btn-secondary">Ligar: +258 87 488 8990</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Gaveta / Modal do Cesto de Compras -->
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Cesto de compras" hidden>
+    <div class="cart-drawer-header">
+      <h3>O Seu Cesto de Compras</h3>
+      <button type="button" class="close-drawer" id="close-cart" aria-label="Fechar cesto">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="empty-cart">O seu cesto está vazio. Adicione peças do catálogo para encomendar.</p>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-customer-form" id="cart-customer-form">
+        <div class="cart-step-header">
+          <p class="cart-customer-title">Dados do Cliente</p>
+          <span class="cart-step-indicator" id="cart-step-indicator">Passo 1 de 4</span>
+        </div>
+
+        <div class="cart-step-progress" aria-hidden="true">
+          <div class="cart-step-progress-bar" id="cart-step-progress-bar" style="width: 25%"></div>
+        </div>
+
+        <div id="cart-customer-steps">
+          <div class="cart-step" data-step="1">
+            <label class="cart-field">
+              <span>1. Qual é o seu nome completo? *</span>
+              <input type="text" id="customer-name" placeholder="Ex: Ana Maria Machava" autocomplete="name" required>
+            </label>
+          </div>
+
+          <div class="cart-step" data-step="2" hidden>
+            <label class="cart-field">
+              <span>2. Qual é a sua idade? *</span>
+              <input type="number" id="customer-age" min="1" max="120" placeholder="Ex: 24" required>
+            </label>
+          </div>
+
+          <div class="cart-step" data-step="3" hidden>
+            <label class="cart-field">
+              <span>3. Em que província reside? *</span>
+              <select id="customer-province" required>
+                <option value="">Selecionar província...</option>
+                <option value="Maputo Cidade">Maputo Cidade</option>
+                <option value="Maputo Província">Maputo Província</option>
+                <option value="Gaza">Gaza</option>
+                <option value="Inhambane">Inhambane</option>
+                <option value="Sofala">Sofala</option>
+                <option value="Manica">Manica</option>
+                <option value="Tete">Tete</option>
+                <option value="Zambézia">Zambézia</option>
+                <option value="Nampula">Nampula</option>
+                <option value="Cabo Delgado">Cabo Delgado</option>
+                <option value="Niassa">Niassa</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="cart-step" data-step="4" hidden>
+            <label class="cart-field">
+              <span>4. Qual é o seu bairro? *</span>
+              <input type="text" id="customer-neighborhood" placeholder="Ex: Polana Cimento" required>
+            </label>
+          </div>
+
+          <p class="cart-form-error" id="customer-form-error" hidden></p>
+
+          <div class="cart-step-nav">
+            <button type="button" class="btn-step-prev" id="customer-step-prev" hidden>← Anterior</button>
+            <button type="button" class="btn-step-next" id="customer-step-next">Seguinte →</button>
+          </div>
+        </div>
+
+        <div class="cart-customer-summary" id="cart-customer-summary" hidden>
+          <div class="cart-customer-summary-text" id="cart-customer-summary-text"></div>
+          <button type="button" class="btn-step-edit" id="customer-edit-btn">Editar dados</button>
+        </div>
+      </div>
+      <div class="cart-summary-rows">
+        <div class="cart-summary-row">
+          <span>Subtotal:</span>
+          <span id="cart-subtotal">0,00 MT</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>IVA (16%):</span>
+          <span id="cart-iva">0,00 MT</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Total (c/ IVA):</span>
+          <strong id="cart-total">0,00 MT</strong>
+        </div>
+      </div>
+      <p class="cart-note">Para confirmar tamanhos e concluir a compra, envie o pedido pelo WhatsApp (+258 87 488 8990) ou para o nosso atendimento.</p>
+      <button type="button" class="btn-whatsapp full-width" id="checkout-whatsapp-btn">Encomendar pelo WhatsApp</button>
+      <button type="button" class="btn-primary full-width" id="checkout-chat-btn">Finalizar Pedido no Atendimento</button>
+      <a href="tel:+258874888990" class="btn-secondary full-width" style="text-align:center">Ligar: +258 87 488 8990</a>
+    </div>
+  </aside>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>FASHION, LDA.</strong>
+        <p>Comercialização de roupas femininas (16 aos 50 anos) • Vestidos, Roupas Íntimas, Blusas, Calças e Lenços.</p>
+      </div>
+      <div class="footer-right">
+        <p><strong>Contacto:</strong> +258 87 488 8990</p>
+        <p><em>Vista-se com estilo, escolha FASHION!</em></p>
+        <button type="button" class="footer-admin-link" id="open-admin-footer">⚙ Gerir Preços (Admin)</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Assistente Virtual Flutuante -->
+  <div class="chat-widget" id="chat-widget">
+    <section class="chat chat-floating" id="chat-panel" aria-label="Assistente virtual flutuante" hidden>
+      <header class="chat-header">
+        <div class="agent-avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 3v4M9 3h6"/><circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r="1" fill="currentColor" stroke="none"/><path d="M9 17h6"/></svg>
+        </div>
+        <div class="agent-details">
+          <h3>Assistente • FASHION, LDA.</h3>
+          <p class="status"><span class="status-dot"></span> Online • +258 87 488 8990</p>
+        </div>
+        <button type="button" class="chat-close-btn" id="close-chat" aria-label="Minimizar assistente">✕</button>
+      </header>
+
+      <div class="conversation" id="conversation">
+        <div class="date-divider"><span>Hoje</span></div>
+        <div class="message-row incoming">
+          <div class="small-avatar" aria-hidden="true">✦</div>
+          <div class="message-group">
+            <div class="bubble">Olá! Seja bem-vinda à loja virtual da <strong>FASHION, LDA.</strong> Comercializamos vestidos, roupas íntimas, blusas, calças e lenços (dos 16 aos 50 anos). Como posso ajudar hoje?</div>
+            <time>Agora</time>
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-bottom">
+        <section class="suggestions" aria-label="Perguntas frequentes">
+          <div class="suggestion-list">
+            <button type="button" data-faq="catalogo">Catálogo e preços <span aria-hidden="true">↗</span></button>
+            <button type="button" data-faq="tamanho">Tamanhos <span aria-hidden="true">↗</span></button>
+            <button type="button" data-faq="preco">Faixas e preços <span aria-hidden="true">↗</span></button>
+            <button type="button" data-faq="pecas">Outras peças <span aria-hidden="true">↗</span></button>
+            <button type="button" data-faq="comoComprar">Como comprar <span aria-hidden="true">↗</span></button>
+            <button type="button" data-faq="contacto">Contacto <span aria-hidden="true">↗</span></button>
+          </div>
+        </section>
+        <div class="composer" role="group" aria-label="Compor mensagem">
+          <input type="text" id="message-input" placeholder="Pergunte sobre peças, preços ou tamanhos..." aria-label="Escreva a sua mensagem" autocomplete="off">
+          <button type="button" id="send-button" class="send-button" aria-label="Enviar mensagem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </button>
+        </div>
+        <footer>Atendimento Virtual • FASHION, LDA.</footer>
+      </div>
+    </section>
+
+    <button type="button" class="chat-fab" id="chat-fab" aria-label="Abrir assistente virtual" aria-expanded="false" aria-controls="chat-panel">
+      <span class="chat-fab-icon chat-fab-icon-open" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 3v4M9 3h6"/><circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r="1" fill="currentColor" stroke="none"/><path d="M9 17h6"/></svg>
+      </span>
+      <span class="chat-fab-icon chat-fab-icon-close" aria-hidden="true">✕</span>
+      <span class="chat-fab-label"><span class="status-dot"></span> Assistente</span>
+    </button>
+  </div>
+
+  <!-- Painel Administrativo de Gestão de Preços -->
+  <div class="admin-overlay" id="admin-overlay" hidden></div>
+  <section class="admin-modal is-auth-mode" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title" hidden>
+    <header class="admin-header">
+      <div>
+        <span class="admin-eyebrow">ACESSO RESTRITO • FASHION, LDA.</span>
+        <h2 id="admin-modal-title">Painel Administrativo — Preços & Imagens</h2>
+      </div>
+      <div class="admin-header-actions">
+        <button type="button" class="btn-outline-sm" id="admin-inline-mode-btn" hidden>
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          Editar no Catálogo
+        </button>
+        <button type="button" class="btn-outline-sm" id="admin-toggle-creds" hidden>
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777Zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+          Credenciais
+        </button>
+        <button type="button" class="btn-outline-sm" id="admin-logout-btn" hidden>Sair</button>
+        <button type="button" class="close-drawer" id="close-admin" aria-label="Fechar painel administrativo">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Tela de Autenticação (Email e Senha) -->
+    <div class="admin-auth-view" id="admin-auth-view">
+      <div class="admin-auth-card">
+        <div class="admin-lock-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3>Autenticação de Administrador</h3>
+        <p>Introduza o email e a senha de administrador para aceder à gestão de preços e imagens da loja.</p>
+
+        <form id="admin-login-form" class="admin-auth-form" novalidate>
+          <div class="admin-field">
+            <label for="admin-login-email">Email de Administrador</label>
+            <input type="email" id="admin-login-email" class="admin-input full-width" placeholder="admin@fashion.co.mz" autocomplete="username" required>
+          </div>
+
+          <div class="admin-field">
+            <label for="admin-login-password">Senha</label>
+            <div class="admin-password-wrap">
+              <input type="password" id="admin-login-password" class="admin-input full-width" placeholder="Introduza a sua senha" autocomplete="current-password" required>
+              <button type="button" class="admin-toggle-pass" id="admin-toggle-pass" aria-label="Mostrar ou ocultar senha">Ver</button>
+            </div>
+          </div>
+
+          <p class="admin-auth-error" id="admin-auth-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn-primary full-width">Entrar no Painel</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Área Autenticada de Gestão de Preços -->
+    <div class="admin-dashboard-view" id="admin-dashboard-view" hidden>
+      <div class="admin-workspace">
+        <aside class="admin-sidebar" id="admin-sidebar" aria-label="Menu do painel administrativo">
+          <div class="admin-sidebar-top">
+            <span class="admin-sidebar-brand">Menu</span>
+            <button type="button" class="admin-sidebar-toggle" id="admin-sidebar-toggle" aria-expanded="true" aria-label="Colapsar menu lateral" title="Colapsar / Expandir menu">
+              <span aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              </span>
+            </button>
+          </div>
+
+          <nav class="admin-sidebar-nav">
+            <div class="admin-sidebar-group">
+              <span class="admin-sidebar-section-title">Gestão</span>
+              <button type="button" class="admin-nav-item active" data-admin-nav="products" title="Produtos & Preços">
+                <span class="admin-nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 9.4 7.55 4.24"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" x2="12" y1="22" y2="12"/></svg>
+                </span>
+                <span class="admin-nav-label">Produtos & Preços</span>
+              </button>
+              <button type="button" class="admin-nav-item" data-admin-nav="kpis" title="Indicadores">
+                <span class="admin-nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
+                </span>
+                <span class="admin-nav-label">Indicadores</span>
+              </button>
+              <button type="button" class="admin-nav-item" data-admin-nav="bulk" title="Ajuste Rápido">
+                <span class="admin-nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="2" x2="6" y1="14" y2="14"/><line x1="10" x2="14" y1="8" y2="8"/><line x1="18" x2="22" y1="16" y2="16"/></svg>
+                </span>
+                <span class="admin-nav-label">Ajuste Rápido</span>
+              </button>
+            </div>
+
+            <div class="admin-sidebar-group">
+              <span class="admin-sidebar-section-title">Ferramentas</span>
+              <button type="button" class="admin-nav-item" data-admin-proxy="#admin-inline-mode-btn" title="Editar no Catálogo">
+                <span class="admin-nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                </span>
+                <span class="admin-nav-label">Editar no Catálogo</span>
+              </button>
+              <button type="button" class="admin-nav-item" data-admin-proxy="#admin-toggle-creds" title="Credenciais">
+                <span class="admin-nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777Zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                </span>
+                <span class="admin-nav-label">Credenciais</span>
+              </button>
+              <button type="button" class="admin-nav-item" data-admin-proxy="#admin-export-btn" title="Exportar JSON">
+                <span class="admin-nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                </span>
+                <span class="admin-nav-label">Exportar JSON</span>
+              </button>
+              <button type="button" class="admin-nav-item admin-nav-item-danger" data-admin-proxy="#admin-reset-all-btn" title="Repor Originais">
+                <span class="admin-nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                </span>
+                <span class="admin-nav-label">Repor Originais</span>
+              </button>
+            </div>
+          </nav>
+        </aside>
+
+        <div class="admin-main-content" id="admin-main-content">
+          <!-- Subpainel para Alterar Email e Senha -->
+          <form class="admin-creds-panel" id="admin-credentials-panel" hidden novalidate>
+        <div class="admin-creds-header">
+          <strong>Alterar Credenciais de Acesso</strong>
+          <span>Atualize o email e/ou a senha usados para abrir este painel.</span>
+        </div>
+        <div class="admin-creds-grid">
+          <div class="admin-field">
+            <label for="admin-new-email">Novo Email</label>
+            <input type="email" id="admin-new-email" class="admin-input full-width" required>
+          </div>
+          <div class="admin-field">
+            <label for="admin-new-password">Nova Senha (mín. 4 caracteres)</label>
+            <input type="password" id="admin-new-password" class="admin-input full-width" placeholder="Deixe vazio para manter a actual">
+          </div>
+          <div class="admin-field">
+            <label for="admin-confirm-password">Confirmar Nova Senha</label>
+            <input type="password" id="admin-confirm-password" class="admin-input full-width" placeholder="Repita a nova senha">
+          </div>
+        </div>
+        <div class="admin-creds-actions">
+          <button type="button" class="btn-outline-sm" id="admin-creds-cancel">Cancelar</button>
+          <button type="submit" class="btn-primary">Guardar Credenciais</button>
+        </div>
+      </form>
+
+      <div class="admin-kpis">
+        <div class="admin-kpi-card">
+          <span>Total de Peças</span>
+          <strong id="admin-kpi-total">43</strong>
+        </div>
+        <div class="admin-kpi-card">
+          <span>Peças Alteradas</span>
+          <strong id="admin-kpi-modified">0</strong>
+        </div>
+        <div class="admin-kpi-card">
+          <span>Intervalo Actual</span>
+          <strong id="admin-kpi-range">300,00 MT – 1.200,00 MT</strong>
+        </div>
+      </div>
+
+      <div class="admin-quick-cats" id="admin-quick-cats" role="tablist" aria-label="Categorias rápidas">
+        <button type="button" class="admin-cat-chip active" data-admin-cat="todos">Todos</button>
+        <button type="button" class="admin-cat-chip" data-admin-cat="Vestidos">Vestidos</button>
+        <button type="button" class="admin-cat-chip" data-admin-cat="Roupas Íntimas">Roupas Íntimas</button>
+        <button type="button" class="admin-cat-chip" data-admin-cat="Blusas">Blusas</button>
+        <button type="button" class="admin-cat-chip" data-admin-cat="Calças">Calças</button>
+        <button type="button" class="admin-cat-chip" data-admin-cat="Lenços">Lenços</button>
+      </div>
+
+      <div class="admin-toolbar">
+        <div class="admin-filters">
+          <input type="search" id="admin-search" class="admin-input" placeholder="Pesquisar peça ou cor..." aria-label="Pesquisar produto no painel admin">
+          <select id="admin-age-filter" class="admin-select" aria-label="Filtrar faixa etária no painel admin">
+            <option value="todas">Todas as faixas</option>
+            <option value="16-21">16 – 21 anos</option>
+            <option value="22-50">22 – 50 anos</option>
+          </select>
+          <label class="admin-autosave-toggle">
+            <input type="checkbox" id="admin-autosave-checkbox" checked>
+            <span>Guardar automaticamente</span>
+          </label>
+        </div>
+
+        <div class="admin-bulk-box" aria-label="Ajuste de preços em massa">
+          <span class="bulk-label">Rápido:</span>
+          <button type="button" class="admin-preset-btn" data-bulk-val="-50" data-bulk-mode="fixed">-50 MT</button>
+          <button type="button" class="admin-preset-btn" data-bulk-val="50" data-bulk-mode="fixed">+50 MT</button>
+          <button type="button" class="admin-preset-btn" data-bulk-val="-10" data-bulk-mode="percent">-10%</button>
+          <button type="button" class="admin-preset-btn" data-bulk-val="10" data-bulk-mode="percent">+10%</button>
+          <input type="number" id="admin-bulk-value" class="admin-bulk-input" placeholder="Outro" step="any" inputmode="decimal" aria-label="Valor personalizado do ajuste em massa">
+          <select id="admin-bulk-mode" class="admin-select" aria-label="Tipo de ajuste">
+            <option value="percent">%</option>
+            <option value="fixed">MT</option>
+          </select>
+          <button type="button" class="btn-outline-sm" id="admin-bulk-apply">Aplicar</button>
+        </div>
+      </div>
+
+      <div class="admin-status-banner" id="admin-status-banner" role="status" aria-live="polite" hidden></div>
+
+      <div class="admin-list-header">
+        <span>Produto</span>
+        <span>Faixa Etária</span>
+        <span>Preço (MT)</span>
+        <span>Ação</span>
+      </div>
+
+      <div class="admin-product-list" id="admin-product-list">
+        <!-- Preenchido dinamicamente por script.js -->
+      </div>
+
+      <footer class="admin-footer">
+        <div class="admin-footer-left">
+          <button type="button" class="btn-outline-sm" id="admin-export-btn">Exportar JSON</button>
+          <button type="button" class="btn-danger-outline" id="admin-reset-all-btn">Repor Originais</button>
+        </div>
+        <div class="admin-footer-right">
+          <button type="button" class="btn-secondary" id="admin-cancel-btn">Fechar</button>
+          <button type="button" class="btn-primary" id="admin-save-btn">Guardar Alterações</button>
+        </div>
+      </footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <input type="file" id="admin-image-file-input" accept="image/*" hidden>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
